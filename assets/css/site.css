@@ -180,3 +180,12 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+
+.text-primary,
+.nav .nav-link.active {
+    color: #b82e20 !important;
+}
+
+.card-circle {
+    background-color: #b82e20 !important;
+}
