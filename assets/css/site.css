@@ -189,3 +189,23 @@ input:focus, select:focus
 .card-circle {
     background-color: #b82e20 !important;
 }
+
+form a {
+    color: #b82e20;
+    text-decoration: underline;
+}
+
+form a:hover {
+    color: #8f2217;
+}
+
+.btn-primary {
+    background-color: #b82e20;
+    border-color: #b82e20;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #8f2217;
+    border-color: #8f2217;
+}
