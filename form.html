@@ -121,9 +121,13 @@
 
           <div class="border">
 
-            <label for="title">Title</label>
+            <p class="font-size-sm text-muted">
+              Fields marked with <span class="text-danger">*</span> are required.
+            </p>
+
+            <label for="title">Title <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <select class="custom-select" id="title">
+              <select class="custom-select" id="title" required>
                 <option value="? string: ?"></option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
@@ -138,19 +142,20 @@
               </select>
             </div>
 
-            <label for="first">First Name</label>
+            <label for="first">First Name <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="given-name">
+              <input type="text" id="first" class="form-control" autocomplete="given-name" required>
             </div>
 
-            <label for="last">Last Name</label>
+            <label for="last">Last Name <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="family-name" maxlength="40">
+              <input type="text" id="last" class="form-control" 
+                autocomplete="family-name" maxlength="40" required>
             </div>
 
-            <label for="email">Email Address</label>
+            <label for="email">Email Address <span class="text-danger" aria-hidden="true">*</span></label>
             <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="email">
+              <input type="text" id="email" class="form-control" autocomplete="email" required>
             </div>
 
             <div class="custom-control custom-checkbox form-group">
